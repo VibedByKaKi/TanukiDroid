@@ -1,3 +1,11 @@
+[![](https://shields.kaki87.net/github/stars/slapperwan/gh4a?label=upstream)](https://github.com/slapperwan/gh4a)
+
+[![](https://shields.kaki87.net/badge/github.com-main-blue?style=flat&logo=github)](https://github.com/VibedByKaKi/TanukiDroid)
+[![](https://shields.kaki87.net/github/stars/VibedByKaKi/TanukiDroid)](https://github.com/VibedByKaKi/TanukiDroid)
+
+[![](https://shields.kaki87.net/badge/git.kaki87.net-mirror-green?style=flat&logo=forgejo)](https://git.kaki87.net/VibedByKaKi/TanukiDroid)
+[![](https://shields.kaki87.net/gitea/stars/VibedByKaKi/TanukiDroid?gitea_url=https%3A%2F%2Fgit.kaki87.net&logo=forgejo)](https://git.kaki87.net/VibedByKaKi/TanukiDroid)
+
 # VibedByKaKi/TanukiDroid
 
 GitLab client for Android. Fork of [OctoDroid (gh4a)](https://github.com/slapperwan/gh4a) with GitHub support replaced by multi-instance GitLab support.
@@ -18,7 +26,7 @@ The APK is a rolling GitHub prerelease on the [`latest`](https://github.com/Vibe
 
 ## Screenshot
 
-![](../screenshot.webp)
+![](assets/screenshot.webp)
 
 ## CI
 
